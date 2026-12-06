@@ -501,7 +501,7 @@ i.ch{display:inline-block;width:14px;height:14px;padding:0;border-radius:4px;ver
 <button class="btn" id="pBtn" type="submit">Quiero mi vídeo gratis</button>
 </form>
 <p id="pAviso" class="pav" role="status"></p>
-<p style="margin:18px 0 0">También en Instagram: <b>@grada.studio</b></p>
+<p style="margin:18px 0 0">También en Instagram: <b>@gradastudio.es</b></p>
 </div>
 </section>
 
@@ -518,7 +518,7 @@ const c=b.dataset.c;document.querySelectorAll('.it').forEach(it=>it.hidden=!(c==
 <script>
 (()=>{
 // ── Contacto: cuando haya número de WhatsApp, ponerlo aquí (solo cifras, con 34 delante). Vacío = Instagram.
-const WHATSAPP='', INSTAGRAM='grada.studio';window.GRADA={WHATSAPP,INSTAGRAM};
+const WHATSAPP='', INSTAGRAM='gradastudio.es';window.GRADA={WHATSAPP,INSTAGRAM};
 const $=id=>document.getElementById(id);
 // vídeos de packs: carga perezosa
 const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause()}),{rootMargin:'200px'});
@@ -592,7 +592,7 @@ $('pide').addEventListener('submit',async()=>{
   const txt=`Hola Grada, soy de ${club}. Quiero mi vídeo gratis. Mi contacto: ${con}. Os mando el escudo.`;
   if(WHATSAPP){window.open('https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(txt),'_blank','noopener');return}
   try{await navigator.clipboard.writeText(txt);$('pAviso').textContent='Mensaje copiado. Pégalo en el chat de Instagram que se acaba de abrir y mándanos tu escudo.'}
-  catch(e){$('pAviso').textContent='Escríbenos a @grada.studio en Instagram: «'+txt+'»'}
+  catch(e){$('pAviso').textContent='Escríbenos a @gradastudio.es en Instagram: «'+txt+'»'}
   window.open('https://ig.me/m/'+INSTAGRAM,'_blank','noopener');
 });
 })();
@@ -758,7 +758,7 @@ new MutationObserver(marcar).observe(document.body,{childList:true,subtree:true}
 </div>
 <script>
 (()=>{
-const {WHATSAPP,INSTAGRAM}=window.GRADA||{WHATSAPP:'',INSTAGRAM:'grada.studio'};
+const {WHATSAPP,INSTAGRAM}=window.GRADA||{WHATSAPP:'',INSTAGRAM:'gradastudio.es'};
 const ir=(id,t)=>`<a href="#${id}" data-ir="${id}">${t}</a>`;
 const IG='@'+INSTAGRAM;
 // Cada respuesta sale de lo que ya pone la web (precios, dudas, packs, agencias). k = palabras que la activan.
